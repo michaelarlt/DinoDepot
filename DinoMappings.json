@@ -3,6 +3,10 @@
     {
       "fromClass": "/GreaterSaber/Smilodon_Character_BP.Smilodon_Character_BP",
       "toClass": "/GreaterSaber/Barbourofelis_Character_BP.Barbourofelis_Character_BP"
+    },
+     {
+      "fromClass": "/Game/PrimalEarth/Dinos/Carno/Carno_Character_BP.Carno_Character_BP",
+      "toClass": "/FerasTLCs_Carnotaurus/TLCCarno_Character_BP.TLCCarno_Character_BP"
     }
   ]
 }
